@@ -1,0 +1,4 @@
+Name: Ananya Sharma
+Experience: 2 years
+Skills: Python, Flask, PostgreSQL, AWS, Docker, Git
+Education: B.Tech Computer Science

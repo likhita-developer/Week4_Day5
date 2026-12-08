@@ -1,0 +1,4 @@
+Name: Meera Patel
+Experience: 3 years
+Skills: Python, NLP, Transformers, PyTorch, Deep Learning, Scikit-learn
+Education: M.Sc Artificial Intelligence

@@ -1,0 +1,4 @@
+Name: Vikram Singh
+Experience: 6 years
+Skills: C++, Java, Data Structures, Algorithms, Linux, Git
+Education: M.Tech Computer Science

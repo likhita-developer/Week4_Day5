@@ -1,0 +1,16 @@
+Name: Ananya Sharma
+
+Professional Summary:
+Python Developer with 3 years of experience
+in software development.
+
+Technical Skills:
+Python, Django, FastAPI, SQL, REST API,
+Git, Machine Learning.
+
+Education:
+B.Tech in Computer Science.
+
+Experience:
+3 years of experience developing
+Python applications and REST APIs.

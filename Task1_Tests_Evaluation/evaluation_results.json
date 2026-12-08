@@ -1,0 +1,429 @@
+{
+    "project": "AI Resume Analyzer",
+    "dataset_size": 8,
+    "evaluation_results": {
+        "prompt_v1": {
+            "prompt": "PROMPT V1",
+            "total_resumes": 8,
+            "successful_resumes": 8,
+            "exact_matches": 7,
+            "precision": 1.0,
+            "recall": 0.9787,
+            "extraction_accuracy": 0.875,
+            "true_positive": 46,
+            "false_positive": 0,
+            "false_negative": 1,
+            "resume_results": [
+                {
+                    "resume_file": "resume1.txt",
+                    "true_positive": 6,
+                    "false_positive": 0,
+                    "false_negative": 1,
+                    "precision": 1.0,
+                    "recall": 0.8571428571428571,
+                    "exact_match": false,
+                    "expected_skills": [
+                        "django",
+                        "fastapi",
+                        "git",
+                        "postgresql",
+                        "python",
+                        "rest api",
+                        "sql"
+                    ],
+                    "extracted_skills": [
+                        "django",
+                        "fastapi",
+                        "git",
+                        "python",
+                        "rest api",
+                        "sql"
+                    ]
+                },
+                {
+                    "resume_file": "resume2.txt",
+                    "true_positive": 5,
+                    "false_positive": 0,
+                    "false_negative": 0,
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "exact_match": true,
+                    "expected_skills": [
+                        "machine learning",
+                        "numpy",
+                        "pandas",
+                        "python",
+                        "tensorflow"
+                    ],
+                    "extracted_skills": [
+                        "machine learning",
+                        "numpy",
+                        "pandas",
+                        "python",
+                        "tensorflow"
+                    ]
+                },
+                {
+                    "resume_file": "resume3.txt",
+                    "true_positive": 6,
+                    "false_positive": 0,
+                    "false_negative": 0,
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "exact_match": true,
+                    "expected_skills": [
+                        "docker",
+                        "git",
+                        "java",
+                        "mysql",
+                        "rest api",
+                        "spring boot"
+                    ],
+                    "extracted_skills": [
+                        "docker",
+                        "git",
+                        "java",
+                        "mysql",
+                        "rest api",
+                        "spring boot"
+                    ]
+                },
+                {
+                    "resume_file": "resume4.txt",
+                    "true_positive": 6,
+                    "false_positive": 0,
+                    "false_negative": 0,
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "exact_match": true,
+                    "expected_skills": [
+                        "css",
+                        "html",
+                        "javascript",
+                        "mongodb",
+                        "node.js",
+                        "react"
+                    ],
+                    "extracted_skills": [
+                        "css",
+                        "html",
+                        "javascript",
+                        "mongodb",
+                        "node.js",
+                        "react"
+                    ]
+                },
+                {
+                    "resume_file": "resume5.txt",
+                    "true_positive": 5,
+                    "false_positive": 0,
+                    "false_negative": 0,
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "exact_match": true,
+                    "expected_skills": [
+                        "excel",
+                        "power bi",
+                        "python",
+                        "sql",
+                        "tableau"
+                    ],
+                    "extracted_skills": [
+                        "excel",
+                        "power bi",
+                        "python",
+                        "sql",
+                        "tableau"
+                    ]
+                },
+                {
+                    "resume_file": "resume6.txt",
+                    "true_positive": 6,
+                    "false_positive": 0,
+                    "false_negative": 0,
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "exact_match": true,
+                    "expected_skills": [
+                        "aws",
+                        "docker",
+                        "flask",
+                        "git",
+                        "postgresql",
+                        "python"
+                    ],
+                    "extracted_skills": [
+                        "aws",
+                        "docker",
+                        "flask",
+                        "git",
+                        "postgresql",
+                        "python"
+                    ]
+                },
+                {
+                    "resume_file": "resume7.txt",
+                    "true_positive": 6,
+                    "false_positive": 0,
+                    "false_negative": 0,
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "exact_match": true,
+                    "expected_skills": [
+                        "algorithms",
+                        "c++",
+                        "data structures",
+                        "git",
+                        "java",
+                        "linux"
+                    ],
+                    "extracted_skills": [
+                        "algorithms",
+                        "c++",
+                        "data structures",
+                        "git",
+                        "java",
+                        "linux"
+                    ]
+                },
+                {
+                    "resume_file": "resume8.txt",
+                    "true_positive": 6,
+                    "false_positive": 0,
+                    "false_negative": 0,
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "exact_match": true,
+                    "expected_skills": [
+                        "deep learning",
+                        "nlp",
+                        "python",
+                        "pytorch",
+                        "scikit-learn",
+                        "transformers"
+                    ],
+                    "extracted_skills": [
+                        "deep learning",
+                        "nlp",
+                        "python",
+                        "pytorch",
+                        "scikit-learn",
+                        "transformers"
+                    ]
+                }
+            ]
+        },
+        "prompt_v2": {
+            "prompt": "PROMPT V2",
+            "total_resumes": 8,
+            "successful_resumes": 8,
+            "exact_matches": 8,
+            "precision": 1.0,
+            "recall": 1.0,
+            "extraction_accuracy": 1.0,
+            "true_positive": 47,
+            "false_positive": 0,
+            "false_negative": 0,
+            "resume_results": [
+                {
+                    "resume_file": "resume1.txt",
+                    "true_positive": 7,
+                    "false_positive": 0,
+                    "false_negative": 0,
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "exact_match": true,
+                    "expected_skills": [
+                        "django",
+                        "fastapi",
+                        "git",
+                        "postgresql",
+                        "python",
+                        "rest api",
+                        "sql"
+                    ],
+                    "extracted_skills": [
+                        "django",
+                        "fastapi",
+                        "git",
+                        "postgresql",
+                        "python",
+                        "rest api",
+                        "sql"
+                    ]
+                },
+                {
+                    "resume_file": "resume2.txt",
+                    "true_positive": 5,
+                    "false_positive": 0,
+                    "false_negative": 0,
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "exact_match": true,
+                    "expected_skills": [
+                        "machine learning",
+                        "numpy",
+                        "pandas",
+                        "python",
+                        "tensorflow"
+                    ],
+                    "extracted_skills": [
+                        "machine learning",
+                        "numpy",
+                        "pandas",
+                        "python",
+                        "tensorflow"
+                    ]
+                },
+                {
+                    "resume_file": "resume3.txt",
+                    "true_positive": 6,
+                    "false_positive": 0,
+                    "false_negative": 0,
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "exact_match": true,
+                    "expected_skills": [
+                        "docker",
+                        "git",
+                        "java",
+                        "mysql",
+                        "rest api",
+                        "spring boot"
+                    ],
+                    "extracted_skills": [
+                        "docker",
+                        "git",
+                        "java",
+                        "mysql",
+                        "rest api",
+                        "spring boot"
+                    ]
+                },
+                {
+                    "resume_file": "resume4.txt",
+                    "true_positive": 6,
+                    "false_positive": 0,
+                    "false_negative": 0,
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "exact_match": true,
+                    "expected_skills": [
+                        "css",
+                        "html",
+                        "javascript",
+                        "mongodb",
+                        "node.js",
+                        "react"
+                    ],
+                    "extracted_skills": [
+                        "css",
+                        "html",
+                        "javascript",
+                        "mongodb",
+                        "node.js",
+                        "react"
+                    ]
+                },
+                {
+                    "resume_file": "resume5.txt",
+                    "true_positive": 5,
+                    "false_positive": 0,
+                    "false_negative": 0,
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "exact_match": true,
+                    "expected_skills": [
+                        "excel",
+                        "power bi",
+                        "python",
+                        "sql",
+                        "tableau"
+                    ],
+                    "extracted_skills": [
+                        "excel",
+                        "power bi",
+                        "python",
+                        "sql",
+                        "tableau"
+                    ]
+                },
+                {
+                    "resume_file": "resume6.txt",
+                    "true_positive": 6,
+                    "false_positive": 0,
+                    "false_negative": 0,
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "exact_match": true,
+                    "expected_skills": [
+                        "aws",
+                        "docker",
+                        "flask",
+                        "git",
+                        "postgresql",
+                        "python"
+                    ],
+                    "extracted_skills": [
+                        "aws",
+                        "docker",
+                        "flask",
+                        "git",
+                        "postgresql",
+                        "python"
+                    ]
+                },
+                {
+                    "resume_file": "resume7.txt",
+                    "true_positive": 6,
+                    "false_positive": 0,
+                    "false_negative": 0,
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "exact_match": true,
+                    "expected_skills": [
+                        "algorithms",
+                        "c++",
+                        "data structures",
+                        "git",
+                        "java",
+                        "linux"
+                    ],
+                    "extracted_skills": [
+                        "algorithms",
+                        "c++",
+                        "data structures",
+                        "git",
+                        "java",
+                        "linux"
+                    ]
+                },
+                {
+                    "resume_file": "resume8.txt",
+                    "true_positive": 6,
+                    "false_positive": 0,
+                    "false_negative": 0,
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "exact_match": true,
+                    "expected_skills": [
+                        "deep learning",
+                        "nlp",
+                        "python",
+                        "pytorch",
+                        "scikit-learn",
+                        "transformers"
+                    ],
+                    "extracted_skills": [
+                        "deep learning",
+                        "nlp",
+                        "python",
+                        "pytorch",
+                        "scikit-learn",
+                        "transformers"
+                    ]
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,4 @@
+Name: Kiran Reddy
+Experience: 5 years
+Skills: Python, SQL, Power BI, Excel, Tableau
+Education: MBA Business Analytics

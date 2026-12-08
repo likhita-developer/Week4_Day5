@@ -1,0 +1,4 @@
+Name: Priya Reddy
+Experience: 2 years
+Skills: Python, Machine Learning, TensorFlow, Pandas, NumPy
+Education: M.Sc Data Science

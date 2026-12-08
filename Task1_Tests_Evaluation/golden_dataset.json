@@ -1,0 +1,89 @@
+[
+    {
+        "resume_file": "resume1.txt",
+        "expected_skills": [
+            "Python",
+            "Django",
+            "FastAPI",
+            "SQL",
+            "Git",
+            "REST API",
+            "PostgreSQL"
+        ]
+    },
+    {
+        "resume_file": "resume2.txt",
+        "expected_skills": [
+            "Python",
+            "Machine Learning",
+            "TensorFlow",
+            "Pandas",
+            "NumPy"
+        ]
+    },
+    {
+        "resume_file": "resume3.txt",
+        "expected_skills": [
+            "Java",
+            "Spring Boot",
+            "MySQL",
+            "REST API",
+            "Docker",
+            "Git"
+        ]
+    },
+    {
+        "resume_file": "resume4.txt",
+        "expected_skills": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "React",
+            "Node.js",
+            "MongoDB"
+        ]
+    },
+    {
+        "resume_file": "resume5.txt",
+        "expected_skills": [
+            "Python",
+            "SQL",
+            "Power BI",
+            "Excel",
+            "Tableau"
+        ]
+    },
+    {
+        "resume_file": "resume6.txt",
+        "expected_skills": [
+            "Python",
+            "Flask",
+            "PostgreSQL",
+            "AWS",
+            "Docker",
+            "Git"
+        ]
+    },
+    {
+        "resume_file": "resume7.txt",
+        "expected_skills": [
+            "C++",
+            "Java",
+            "Data Structures",
+            "Algorithms",
+            "Linux",
+            "Git"
+        ]
+    },
+    {
+        "resume_file": "resume8.txt",
+        "expected_skills": [
+            "Python",
+            "NLP",
+            "Transformers",
+            "PyTorch",
+            "Deep Learning",
+            "Scikit-learn"
+        ]
+    }
+]

@@ -1,0 +1,20 @@
+Name: Rahul Sharma
+Experience: 3 years
+Education: B.Tech Computer Science
+
+Professional Summary:
+Software developer with experience building web applications
+and working with backend technologies.
+
+Technical Skills:
+Python, Django, FastAPI, SQL, Git, REST API.
+
+Project Experience:
+- Developed a RESTful API using Python and FastAPI.
+- Used PostgreSQL databases for storing application data.
+- Worked with Git for source code management.
+- Built web applications using Django.
+
+Additional Information:
+Strong communication, teamwork, leadership and problem-solving skills.
+Interested in learning cloud computing and artificial intelligence.
